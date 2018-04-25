@@ -1,5 +1,3 @@
-Welcome to the NS wiki!
-
 **Branches**
 1. release **branch** has releases
 1. **develop** branch has development commits
