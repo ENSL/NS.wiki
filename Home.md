@@ -22,7 +22,7 @@ When developing you want to run rebase before creating the pull request to make 
 
 ## Release
 
-When develop branch is ready for release, we merge develop to release branch and tag the merge commit with a version. Release is created through the website.
+When develop branch is ready for release, we create a release branch from develop, merge to master, and tag the merge commit with a version. Release is created through the website.
 
 ## Other rules
 
