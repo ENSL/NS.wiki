@@ -18,7 +18,7 @@ In terms of commands it is something like.
 1. (go to website and create a pull request from new branch to develop)
 
 When developing you want to run rebase before creating the pull request to make sure there are no conflicts. Run 
-`git rebase master` before pushing the develop if develop has changed at all after creating the new branch.
+`git rebase develop` before pushing the develop if develop has changed at all after creating the new branch.
 
 ## Release
 
