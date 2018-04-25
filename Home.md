@@ -1,9 +1,10 @@
-**Branches**
+## Branches
+
 1. release **branch** has releases
 1. **develop** branch has development commits
 1. developers work on their own branches
 
-**Development Workflow**
+## Development Workflow
 
 Developers pull **develop** branch, copy it to a new branch (eg. dev1guy-description-of-feature). When feature or bugfix is done, create a pull request to the develop branch. The new branch is then rebased on top of develop branch, commits added to the develop branch, the new branch is removed and the pull request is closed.
 
