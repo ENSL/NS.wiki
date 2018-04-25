@@ -1,8 +1,33 @@
 Welcome to the NS wiki!
 
 **Branches**
-1. master branch is just for storage, it is not used.
-1. release branch has releases
-1. develop branch has development commits
+1. release **branch** has releases
+1. **develop** branch has development commits
+1. developers work on their own branches
 
 **Development Workflow**
+
+Developers pull **develop** branch, copy it to a new branch (eg. dev1guy-description-of-feature). When feature or bugfix is done, create a pull request to the develop branch. The new branch is then rebased on top of develop branch, commits added to the develop branch, the new branch is removed and the pull request is closed.
+
+In terms of commands it is something like.
+1. git clone git@github.com:ENSL/NS.git
+1. git checkout develop
+1. git checkout -b dev1guy-new-movement develop
+1. (add changes)
+1. git commit -a
+1. git push origin 
+1. (go to website and create a pull request from new branch to develop)
+
+When developing you want to run rebase before creating the pull request to make sure there are no conflicts. Run 
+`git rebase master` before pushing the develop if develop has changed at all after creating the new branch.
+
+## Release
+
+When develop branch is ready for release, we merge develop to release branch and tag the merge commit with a version. Release is created through the website.
+
+## Other rules
+
+1. No binary blobs to the git tree
+1. No temporary or backup files
+1. Do not include extra libraries unless absolutely necessary
+1. Use LF line endings (Linux-style) in repository. Then git can checkout Windows-style (CRLF) when it needs them and commit LF line endings back to repo. This should be transparent to the developer. The .gitattributes and .gitignore files have been configured to enforce this style.
