@@ -1,8 +1,9 @@
 ## Branches
 
-1. release **branch** has releases
+1. master **branch** has releases
 1. **develop** branch has development commits
 1. developers work on their own branches
+1. **release-** branches are created from develop branches
 
 ## Development Workflow
 
