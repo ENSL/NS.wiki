@@ -1,13 +1,13 @@
 ## Branches
 
-1. master **branch** has releases
-1. **develop** branch has development commits
-1. developers work on their own branches
+1. master **branch** has releases; kept stable
+1. **develop** branch has development commits; more unstable
+1. developers work on their own branches which are merged to **develop**
 1. **release-** branches are created from develop branches
 
 ## Development Workflow
 
-Developers pull **develop** branch, copy it to a new branch (eg. dev1guy-description-of-feature). When feature or bugfix is done, create a pull request to the develop branch. The new branch is then rebased on top of develop branch, commits added to the develop branch, the new branch is removed and the pull request is closed.
+Developers pull **develop** branch, copy it to a new branch (eg. dev1guy-description-of-feature). When feature or bugfix is done, create a pull request from the new branch to the develop branch. The new branch is then rebased on top of develop branch and then merged to the develop branch, the new branch is removed and the pull request is closed.
 
 In terms of commands it is something like.
 1. git clone git@github.com:ENSL/NS.git
@@ -20,6 +20,8 @@ In terms of commands it is something like.
 
 When developing you want to run rebase before creating the pull request to make sure there are no conflicts. Run 
 `git rebase develop` before pushing your branch if develop has changed at all after creating the new branch.
+
+The idea here of seperate rebase and pull request is to keep the git history clean but create a merge so commit history has link to Github's pull request.
 
 ## Release
 
