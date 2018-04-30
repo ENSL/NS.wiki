@@ -15,7 +15,7 @@ In terms of commands it is something like.
 1. `git checkout -b dev1guy-new-movement develop`
 1. (add changes to files)
 1. `git commit -a`
-1. `git push origin`
+1. `git push origin dev1guy-new-movement`
 1. (optional step: `git rebase develop` in case develop has new changes after creating the branch)
 1. (go to website and create a pull request from new branch to develop)
 
