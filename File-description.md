@@ -1,7 +1,7 @@
-* kb_act.lst
-* user.scr
-* resource/GameMenu.res
-* delta.lst
+* [kb_act.lst](https://github.com/ENSL/NS/wiki/File-description#kb_actlst)
+* [user.scr](https://github.com/ENSL/NS/wiki/File-description#userscr)
+* [resource/GameMenu.res](https://github.com/ENSL/NS/wiki/File-description#resourcegamemenures)
+* [delta.lst](https://github.com/ENSL/NS/wiki/File-description#deltalst)
 
 
 
